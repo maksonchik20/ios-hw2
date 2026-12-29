@@ -1,7 +1,9 @@
 # WishMaker
 
-ДЗ-1. UIKit, MVC, iOS 18+.
+ДЗ-1 и ДЗ-2. UIKit, MVC, iOS 18+.
 Для запуска открыть `maiggorshunovPW1.xcodeproj`, выбрать симулятор и нажать `⌘R`.
+
+Желания: «My wishes» → ввод текста → «Add wish». Свайп влево по желанию — удалить, изменить или поделиться.
 
 ### 1. Чем неудобен Storyboard?
 

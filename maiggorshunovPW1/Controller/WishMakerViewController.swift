@@ -11,7 +11,10 @@ final class WishMakerViewController: UIViewController {
         static let spacing: CGFloat = 20
         static let buttonHeight: CGFloat = 44
         static let stackRadius: CGFloat = 20
-        static let stackBottom: CGFloat = -40
+        static let stackBottom: CGFloat = -20
+        static let buttonBottom: CGFloat = -40
+        static let buttonRadius: CGFloat = 12
+        static let buttonText = "My wishes"
         static let sliderMin = 0.0
         static let sliderMax = 1.0
         static let red = "Red"
@@ -26,6 +29,7 @@ final class WishMakerViewController: UIViewController {
     private let titleView = UILabel()
     private let descriptionView = UILabel()
     private let toggleButton = UIButton(type: .system)
+    private let addWishButton: UIButton = UIButton(type: .system)
     private let sliderStack = UIStackView()
     private let buttonStack = UIStackView()
     private let sliderRed = CustomSlider(title: Constants.red, min: Constants.sliderMin, max: Constants.sliderMax)
@@ -43,6 +47,7 @@ final class WishMakerViewController: UIViewController {
         view.backgroundColor = .systemPink
         configureTitle()
         configureDescription()
+        configureAddWishButton()
         configureSliders()
         configureButtons()
     }
@@ -85,7 +90,7 @@ final class WishMakerViewController: UIViewController {
         NSLayoutConstraint.activate([
             sliderStack.centerXAnchor.constraint(equalTo: view.centerXAnchor),
             sliderStack.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: Constants.horizontalInset),
-            sliderStack.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: Constants.stackBottom)
+            sliderStack.bottomAnchor.constraint(equalTo: addWishButton.topAnchor, constant: Constants.stackBottom)
         ])
         sliderRed.valueChanged = { [weak self] value in
             self?.color.red = value
@@ -99,6 +104,27 @@ final class WishMakerViewController: UIViewController {
             self?.color.blue = value
             self?.updateColor()
         }
+    }
+
+    private func configureAddWishButton() {
+        addWishButton.translatesAutoresizingMaskIntoConstraints = false
+        addWishButton.backgroundColor = .white
+        addWishButton.setTitleColor(.systemPink, for: .normal)
+        addWishButton.setTitle(Constants.buttonText, for: .normal)
+        addWishButton.layer.cornerRadius = Constants.buttonRadius
+        addWishButton.addTarget(self, action: #selector(addWishButtonPressed), for: .touchUpInside)
+        view.addSubview(addWishButton)
+        NSLayoutConstraint.activate([
+            addWishButton.heightAnchor.constraint(equalToConstant: Constants.buttonHeight),
+            addWishButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: Constants.buttonBottom),
+            addWishButton.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: Constants.horizontalInset),
+            addWishButton.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -Constants.horizontalInset)
+        ])
+    }
+
+    @objc
+    private func addWishButtonPressed() {
+        present(WishStoringViewController(), animated: true)
     }
 
     private func configureButtons() {

@@ -4,6 +4,12 @@
 	classes = {};
 	objectVersion = 56;
 	objects = {
+		97D4EAEDD4855C48363A4237 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "maiggorshunovPW1/Controller/WishStoringViewController.swift"; sourceTree = "<group>"; };
+		49200D8E98F5FE24B93B4264 = { isa = PBXBuildFile; fileRef = 97D4EAEDD4855C48363A4237; };
+		6138B9687156BF179D6F5C5B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "maiggorshunovPW1/View/AddWishCell.swift"; sourceTree = "<group>"; };
+		BA106A88F078BAA642A21AC1 = { isa = PBXBuildFile; fileRef = 6138B9687156BF179D6F5C5B; };
+		E990CFF5C3862148AA59DD80 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "maiggorshunovPW1/View/WrittenWishCell.swift"; sourceTree = "<group>"; };
+		8B7FAA79DC30351F2F6F4F85 = { isa = PBXBuildFile; fileRef = E990CFF5C3862148AA59DD80; };
 		7DBEADED2AC4CE33FC902A19 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "maiggorshunovPW1/AppDelegate.swift"; sourceTree = "<group>"; };
 		924D40C7CDFCA306D285E8C8 = { isa = PBXBuildFile; fileRef = 7DBEADED2AC4CE33FC902A19; };
 		B7C8C0EA120AD0411968FB62 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "maiggorshunovPW1/Controller/WishMakerViewController.swift"; sourceTree = "<group>"; };
@@ -17,7 +23,7 @@
 		AA8EE1E08FBFAD8BCBC531AC = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "maiggorshunovPW1/Resources/Info.plist"; sourceTree = "<group>"; };
 		8EC9A00BFD09B3190AC6B222 = { isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "README.md"; sourceTree = "<group>"; };
 		A6E83CBB3BA467BFCA77A293 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = maiggorshunovPW1.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3F48C061B6E20FDACFABC160 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (924D40C7CDFCA306D285E8C8, C5C06C5A3EF335450DE0C990, 0AFC8F75A253C29A508CC559, 144822D0EBF53F9FBBFE0465, 9CCF55736BC85F6C4675299D); runOnlyForDeploymentPostprocessing = 0; };
+		3F48C061B6E20FDACFABC160 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (49200D8E98F5FE24B93B4264, BA106A88F078BAA642A21AC1, 8B7FAA79DC30351F2F6F4F85, 924D40C7CDFCA306D285E8C8, C5C06C5A3EF335450DE0C990, 0AFC8F75A253C29A508CC559, 144822D0EBF53F9FBBFE0465, 9CCF55736BC85F6C4675299D); runOnlyForDeploymentPostprocessing = 0; };
 		97D3DB8CDA05287DFDAEBE8C = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		95048B4BE6B878A89C25C161 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		E57955EADC618080807D464F = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = "5.0"; IPHONEOS_DEPLOYMENT_TARGET = "18.0"; TARGETED_DEVICE_FAMILY = "1"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SDKROOT = "iphoneos"; CODE_SIGN_STYLE = "Automatic"; PRODUCT_BUNDLE_IDENTIFIER = "ru.hse.maiggorshunov.PW1"; SWIFT_EMIT_LOC_STRINGS = "YES"; INFOPLIST_FILE = "maiggorshunovPW1/Resources/Info.plist"; GENERATE_INFOPLIST_FILE = "NO"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; };
@@ -25,7 +31,7 @@
 		01A4AE3207B4925DBCD09BB7 = { isa = XCConfigurationList; buildConfigurations = (E57955EADC618080807D464F, 910C9D2A4F35023A874C0320); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		CDD0594F25E2D11765293A24 = { isa = PBXNativeTarget; buildConfigurationList = 01A4AE3207B4925DBCD09BB7; buildPhases = (3F48C061B6E20FDACFABC160, 97D3DB8CDA05287DFDAEBE8C, 95048B4BE6B878A89C25C161); buildRules = (); dependencies = (); name = maiggorshunovPW1; productName = maiggorshunovPW1; productReference = A6E83CBB3BA467BFCA77A293; productType = "com.apple.product-type.application"; };
 		FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (A6E83CBB3BA467BFCA77A293); name = Products; sourceTree = "<group>"; };
-		B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (7DBEADED2AC4CE33FC902A19, B7C8C0EA120AD0411968FB62, 7B9C88A5F5BFA3F35812462D, 9AC1D8228AE208F382414F35, B0AAE1EE33B51D6949A6C7C0, AA8EE1E08FBFAD8BCBC531AC, 8EC9A00BFD09B3190AC6B222, FBDC4F23F93125BBEEAE800C); sourceTree = "<group>"; };
+		B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (97D4EAEDD4855C48363A4237, 6138B9687156BF179D6F5C5B, E990CFF5C3862148AA59DD80, 7DBEADED2AC4CE33FC902A19, B7C8C0EA120AD0411968FB62, 7B9C88A5F5BFA3F35812462D, 9AC1D8228AE208F382414F35, B0AAE1EE33B51D6949A6C7C0, AA8EE1E08FBFAD8BCBC531AC, 8EC9A00BFD09B3190AC6B222, FBDC4F23F93125BBEEAE800C); sourceTree = "<group>"; };
 		89E1FD6268CC0F221A2BE178 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { CLANG_ENABLE_MODULES = "YES"; CLANG_ENABLE_OBJC_ARC = "YES"; SWIFT_VERSION = "5.0"; IPHONEOS_DEPLOYMENT_TARGET = "18.0"; SDKROOT = "iphoneos"; ENABLE_USER_SCRIPT_SANDBOXING = "YES"; CLANG_WARN_DOCUMENTATION_COMMENTS = "YES"; GCC_WARN_UNDECLARED_SELECTOR = "YES"; GCC_WARN_UNUSED_VARIABLE = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf"; GCC_OPTIMIZATION_LEVEL = "0"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; ONLY_ACTIVE_ARCH = "YES"; }; };
 		E6DE6C99132752C914FEF632 = { isa = XCBuildConfiguration; name = Release; buildSettings = { CLANG_ENABLE_MODULES = "YES"; CLANG_ENABLE_OBJC_ARC = "YES"; SWIFT_VERSION = "5.0"; IPHONEOS_DEPLOYMENT_TARGET = "18.0"; SDKROOT = "iphoneos"; ENABLE_USER_SCRIPT_SANDBOXING = "YES"; CLANG_WARN_DOCUMENTATION_COMMENTS = "YES"; GCC_WARN_UNDECLARED_SELECTOR = "YES"; GCC_WARN_UNUSED_VARIABLE = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = "wholemodule"; SWIFT_OPTIMIZATION_LEVEL = "-O"; VALIDATE_PRODUCT = "YES"; }; };
 		862894B703A6DEDF96A9DD6C = { isa = XCConfigurationList; buildConfigurations = (89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
